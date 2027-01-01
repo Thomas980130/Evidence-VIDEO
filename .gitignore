@@ -1,0 +1,20 @@
+# Xcode build output
+.build-derived/
+DerivedData/
+build/
+*.xcresult
+
+# Per-user Xcode state
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Local settings and signing files
+.env
+*.mobileprovision
+*.p8
+*.p12
+*.ipa
+*.xcarchive/
